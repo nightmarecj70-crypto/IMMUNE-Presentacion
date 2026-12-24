@@ -5,6 +5,13 @@ IMMUNE reúne en una interfaz local la revisión de mensajes y el análisis
 de archivos. El proyecto busca que las personas puedan distinguir una
 advertencia, una operación bloqueada y un resultado que requiere revisión.
 
+![IMMUNE · Simulated message review](./preview.svg)
+
+**Social engineering · 15-second simulation**  
+A chat message asks for an email password. IMMUNE illustrates why the request deserves a second look. Never share a password in chat. Verify the sender through another channel.
+
+*Simulación visual con un mensaje ficticio. Sin detección en vivo.*
+
 ## Qué se ha demostrado en laboratorio
 
 | Función | Resultado observado |
